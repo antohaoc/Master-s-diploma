@@ -1,0 +1,10 @@
+model,n_gt,correct,swapped_LR,as_generic,missed(background),other,correct_side_rate,swap_rate
+yolov8n_freeze0,420,194,169,25,30,2,0.5344,0.4024
+yolov8n_freeze6,420,225,154,8,30,3,0.5937,0.3667
+yolov8n_freeze10,420,220,157,20,20,3,0.5836,0.3738
+yolo11n_freeze0,420,206,172,8,31,3,0.545,0.4095
+yolo11n_freeze6,420,199,191,5,23,2,0.5103,0.4548
+yolo11n_freeze10,420,213,163,13,28,3,0.5665,0.3881
+yolo26n_freeze0,420,186,194,9,31,0,0.4895,0.4619
+yolo26n_freeze6,420,198,200,3,16,3,0.4975,0.4762
+yolo26n_freeze10,420,189,198,1,32,0,0.4884,0.4714

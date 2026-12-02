@@ -1,0 +1,22 @@
+# середовища і кеш
+.venv/
+venv/
+env/
+.env
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.cache/
+.DS_Store
+Thumbs.db
+.idea/
+
+# локальні результати навчання в корені репозиторію (не sample_data)
+/runs/
+/datasets/
+
+# службові архіви
+*.zip

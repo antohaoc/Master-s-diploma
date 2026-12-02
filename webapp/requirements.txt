@@ -1,0 +1,10 @@
+streamlit>=1.40
+pandas>=2.0
+numpy
+plotly>=5.20
+pyyaml
+pillow
+matplotlib
+# Екран 5 (сегментація на фото). YOLO26 перевірено на ultralytics 8.4.216; менші випуски 8.4.x можуть не знати модуль Segment26.
+# Для CPU-only: pip install --index-url https://download.pytorch.org/whl/cpu torch torchvision
+ultralytics>=8.4.216

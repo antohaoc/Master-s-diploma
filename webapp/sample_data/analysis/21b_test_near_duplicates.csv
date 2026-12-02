@@ -1,0 +1,5 @@
+показник,значення
+test-зображень,276
+md5 test ∩ train/val,0
+test з pHash ≤ 6 до train (можливі майже-дублікати),14
+test з pHash ≤ 10 до train,29

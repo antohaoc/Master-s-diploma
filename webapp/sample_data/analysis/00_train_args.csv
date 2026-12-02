@@ -1,0 +1,10 @@
+model,freeze,epochs,patience,optimizer,lr0,seed,fliplr,mosaic,close_mosaic,imgsz,batch,epochs_run,best_epoch_fitness,best_epoch_maskmAP,early_stopped,train_time_min,sec_per_epoch_median,val_mAP50-95(M)_best
+yolov8n_freeze0,0,100,20,AdamW,0.01,0,0.5,1.0,10,640,16,76,56,56,True,30.7,24.1,0.558
+yolov8n_freeze6,6,100,20,AdamW,0.01,0,0.5,1.0,10,640,16,57,37,37,True,20.6,21.5,0.5572
+yolov8n_freeze10,10,100,20,AdamW,0.01,0,0.5,1.0,10,640,16,100,99,99,False,34.4,20.7,0.4841
+yolo11n_freeze0,0,100,20,AdamW,0.01,0,0.5,1.0,10,640,16,80,60,60,True,36.2,26.9,0.5612
+yolo11n_freeze6,6,100,20,AdamW,0.01,0,0.5,1.0,10,640,16,87,67,67,True,37.7,25.9,0.5651
+yolo11n_freeze10,10,100,20,AdamW,0.01,0,0.5,1.0,10,640,16,57,37,37,True,23.8,24.9,0.5183
+yolo26n_freeze0,0,100,20,AdamW,0.01,0,0.5,1.0,10,640,16,82,62,62,True,56.8,41.5,0.5763
+yolo26n_freeze6,6,100,20,AdamW,0.01,0,0.5,1.0,10,640,16,77,57,57,True,51.9,40.4,0.5474
+yolo26n_freeze10,10,100,20,AdamW,0.01,0,0.5,1.0,10,640,16,56,36,36,True,36.2,38.7,0.5062
